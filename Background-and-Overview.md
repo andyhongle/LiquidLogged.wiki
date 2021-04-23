@@ -1,1 +1,2 @@
-Fill
+# LiquidLogged
+LiquidLogged is a liquid consumption tracking app that logs a user's drinking habits. Users record the type of drink and amount consumed and receive a detailed drinking pattern breakdown which can be sorted by day, week, or month.

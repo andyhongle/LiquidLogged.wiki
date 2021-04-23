@@ -1,4 +1,4 @@
-## LiquidLogged Technologies
+## Technologies Used
 * MongoDB
 * Express
 * React

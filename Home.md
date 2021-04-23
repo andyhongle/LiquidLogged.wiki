@@ -1,6 +1,6 @@
 Welcome to the LiquidLogged wiki!
 
-# MyLiquids Design Documents
+# LiquidLogged Design Documents
 
 * [Background and Overview](https://github.com/andyhongle/MyLiquids/wiki/Background-and-Overview)
 * [Functionality and MVP](https://github.com/andyhongle/MyLiquids/wiki/Functionality-and-MVP)

@@ -1,4 +1,4 @@
-Welcome to the MyLiquids wiki!
+Welcome to the LiquidLogged wiki!
 
 # MyLiquids Design Documents
 
